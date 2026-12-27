@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academics &amp; Degree Programs - Superior University Sargodha</title>
+    <link rel="preload" as="style" href="/build/assets/app-B8Ll_Uez.css" /><link rel="modulepreload" as="script" href="/build/assets/app-6TRizSwQ.js" /><link rel="stylesheet" href="/build/assets/app-B8Ll_Uez.css" /><script type="module" src="/build/assets/app-6TRizSwQ.js"></script></head>
+<body class="min-h-screen flex flex-col bg-superior-alabaster text-superior-ink">
+    <div class="bg-superior-plumDark text-white/90 text-xs border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-4">
+                <span class="font-semibold text-superior-goldLight tracking-wide uppercase">Sargodha Campus</span>
+                <span class="hidden sm:inline text-white/40">|</span>
+                <a href="tel:0482110000" class="hover:text-white">Campus: 048-211-00-00</a>
+                <span class="hidden md:inline text-white/40">|</span>
+                <a href="tel:03111133391" class="hidden md:inline hover:text-white">Admissions Helpline: 0311-1133391</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="/news" class="hover:text-superior-goldLight transition">News &amp; Events</a>
+                <a href="/contact" class="hover:text-superior-goldLight transition">Contact</a>
+                <a href="/portal/login"
+                   class="inline-flex items-center gap-1.5 bg-superior-gold text-superior-plumDark font-bold px-3 py-1 rounded text-[11px] uppercase tracking-wider hover:bg-superior-goldLight transition">
+                    Portals
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <header x-data="{ openMenu: null, openSub: null, mobileOpen: false }"
+        @mouseleave="openMenu = null; openSub = null"
+        class="sticky top-0 z-50 bg-white border-b border-stone-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
+        <!-- Brand Logo -->
+        <a href="" class="flex items-center gap-3 shrink-0 whitespace-nowrap">
+            <div class="w-11 h-11 rounded-full bg-superior-plum flex items-center justify-center text-superior-goldLight font-serif font-bold text-xl border-2 border-superior-gold/40 shadow-xs">
+                S
+            </div>
+            <div>
+                <div class="font-serif text-base sm:text-lg font-bold tracking-tight text-superior-plumDark leading-none">
+                    SUPERIOR UNIVERSITY
+                </div>
+                <div class="text-[10px] font-bold uppercase tracking-[0.2em] text-superior-gold mt-1">
+                    Sargodha Campus
+                </div>
+            </div>
+        </a>
+
+        <!-- Desktop Single-Line Navigation with Multi-Level Dropdowns & Flyouts -->
+        <nav class="hidden xl:flex items-center gap-4 text-[13px] font-semibold text-superior-ink whitespace-nowrap">
+                            <div class="relative shrink-0"
+                     @mouseenter="openMenu = 'about'; openSub = null">
+                    <a href="/about-us"
+                       class="py-7 inline-flex items-center gap-1 hover:text-superior-plum border-b-2 transition whitespace-nowrap"
+                       :class="openMenu === 'about' ? 'border-superior-plum text-superior-plum' : 'border-transparent'">
+                        <span>About Us</span>
+                        <span class="text-[10px] opacity-70">▾</span>
+                    </a>
+
+                    <!-- Level 1 Dropdown Panel -->
+                    <div x-show="openMenu === 'about'"
+                         x-transition.opacity.duration.150ms
+                         x-cloak
+                         class="absolute top-full left-0 w-72 bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/about-us"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 0 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>About Superior University</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/about/3c-philosophy"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 1 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Belief -&gt; 3C -&gt; Impact Philosophy</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/sargodha-campus"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 2 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Sargodha Campus Profile</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/about/vision-mission"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 3 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Vision, Mission &amp; Core Values</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/about/leadership"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 4 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Leadership &amp; Academic Governance</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/about/qec"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 5 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Quality Enhancement Cell (QEC)</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                            </div>
+                </div>
+                            <div class="relative shrink-0"
+                     @mouseenter="openMenu = 'academics'; openSub = null">
+                    <a href="/academics"
+                       class="py-7 inline-flex items-center gap-1 hover:text-superior-plum border-b-2 transition whitespace-nowrap"
+                       :class="openMenu === 'academics' ? 'border-superior-plum text-superior-plum' : 'border-transparent'">
+                        <span>Academics</span>
+                        <span class="text-[10px] opacity-70">▾</span>
+                    </a>
+
+                    <!-- Level 1 Dropdown Panel -->
+                    <div x-show="openMenu === 'academics'"
+                         x-transition.opacity.duration.150ms
+                         x-cloak
+                         class="absolute top-full left-0 w-72 bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = 0">
+                                <a href="/academics"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 0 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Faculties</span>
+                                                                            <span class="text-xs shrink-0">▸</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                                    <div x-show="openSub === 0"
+                                         x-transition.opacity.duration.120ms
+                                         x-cloak
+                                         class="absolute top-0 left-full ml-0.5 w-80 max-h-[75vh] overflow-y-auto bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                    <a href="/academics"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                All Faculties
+                                            </a>
+                                                                                    <a href="/academics?faculty=business-management-sciences"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Business and Management Sciences
+                                            </a>
+                                                                                    <a href="/explore/academics/economics-commerce"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Economics and Commerce
+                                            </a>
+                                                                                    <a href="/explore/academics/social-sciences"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Social Sciences
+                                            </a>
+                                                                                    <a href="/academics?faculty=computer-science-it"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Computer Science and Information Technology
+                                            </a>
+                                                                                    <a href="/academics?faculty=allied-health-sciences"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Allied Health Sciences
+                                            </a>
+                                                                                    <a href="/explore/academics/art-design"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Art and Design
+                                            </a>
+                                                                                    <a href="/explore/academics/pharmacy"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Pharmacy
+                                            </a>
+                                                                                    <a href="/explore/academics/medical-sciences"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Medical Sciences
+                                            </a>
+                                                                                    <a href="/explore/academics/engineering-technology"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Engineering and Technology
+                                            </a>
+                                                                                    <a href="/explore/academics/sciences"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Sciences
+                                            </a>
+                                                                                    <a href="/academics?faculty=arts-humanities"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Faculty of Arts and Humanities
+                                            </a>
+                                                                            </div>
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/academics/undergraduate-studies"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 1 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Undergraduate Studies</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/academics/post-graduate-studies"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 2 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Post Graduate Studies</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/academics/associate-degree-programs"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 3 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Associate Degree Programs</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = 4">
+                                <a href="/explore/academics/medical-colleges"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 4 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Medical Colleges</span>
+                                                                            <span class="text-xs shrink-0">▸</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                                    <div x-show="openSub === 4"
+                                         x-transition.opacity.duration.120ms
+                                         x-cloak
+                                         class="absolute top-0 left-full ml-0.5 w-80 max-h-[75vh] overflow-y-auto bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                    <a href="/explore/academics/medical-colleges"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Azra Naheed Medical College
+                                            </a>
+                                                                                    <a href="/explore/academics/dental-college"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Azra Naheed Dental College
+                                            </a>
+                                                                                    <a href="/explore/academics/teaching-hospitals"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Teaching Hospitals &amp; Clinical Rotations
+                                            </a>
+                                                                            </div>
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/academics/convocation"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 5 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Convocation</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = 6">
+                                <a href="/explore/academics/regulations"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 6 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Regulations</span>
+                                                                            <span class="text-xs shrink-0">▸</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                                    <div x-show="openSub === 6"
+                                         x-transition.opacity.duration.120ms
+                                         x-cloak
+                                         class="absolute top-0 left-full ml-0.5 w-80 max-h-[75vh] overflow-y-auto bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                    <a href="/explore/academics/regulations"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Semester Rules &amp; Grading Policy
+                                            </a>
+                                                                                    <a href="/explore/academics/exam-handbook"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Attendance &amp; Examination Handbook
+                                            </a>
+                                                                            </div>
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/academics/ways-to-study"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 7 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Ways to study (3U1M Framework)</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                            </div>
+                </div>
+                            <div class="relative shrink-0"
+                     @mouseenter="openMenu = 'admissions'; openSub = null">
+                    <a href="/admissions"
+                       class="py-7 inline-flex items-center gap-1 hover:text-superior-plum border-b-2 transition whitespace-nowrap"
+                       :class="openMenu === 'admissions' ? 'border-superior-plum text-superior-plum' : 'border-transparent'">
+                        <span>Admissions</span>
+                        <span class="text-[10px] opacity-70">▾</span>
+                    </a>
+
+                    <!-- Level 1 Dropdown Panel -->
+                    <div x-show="openMenu === 'admissions'"
+                         x-transition.opacity.duration.150ms
+                         x-cloak
+                         class="absolute top-full left-0 w-72 bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/admissions"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 0 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Admissions at Superior University</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/admissions/guidelines"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 1 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Admissions Guidelines</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/admissions"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 2 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Scholarships &amp; Fee Calculator</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/admissions/fee-structure"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 3 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Fee Structure</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/admissions/officers-feedback"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 4 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Officer&#039;s Feedback</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                            </div>
+                </div>
+                            <div class="relative shrink-0"
+                     @mouseenter="openMenu = 'alumni'; openSub = null">
+                    <a href="/alumni"
+                       class="py-7 inline-flex items-center gap-1 hover:text-superior-plum border-b-2 transition whitespace-nowrap"
+                       :class="openMenu === 'alumni' ? 'border-superior-plum text-superior-plum' : 'border-transparent'">
+                        <span>Alumni</span>
+                        <span class="text-[10px] opacity-70">▾</span>
+                    </a>
+
+                    <!-- Level 1 Dropdown Panel -->
+                    <div x-show="openMenu === 'alumni'"
+                         x-transition.opacity.duration.150ms
+                         x-cloak
+                         class="absolute top-full left-0 w-72 bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/alumni"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 0 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Superior Alumni</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/alumni/benefits-services"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 1 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Benefits &amp; Services</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/alumni/giving"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 2 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Giving to Superior University</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/alumni/our-identity"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 3 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Our Identity</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/alumni/events-hub"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 4 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Events Hub</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/alumni/association"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 5 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Alumni Association</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/alumni/newsletter"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 6 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Alumni Newsletter</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/alumni/contact-office"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 7 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Contact Alumni Relations Office</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                            </div>
+                </div>
+                            <div class="relative shrink-0"
+                     @mouseenter="openMenu = 'research'; openSub = null">
+                    <a href="/research"
+                       class="py-7 inline-flex items-center gap-1 hover:text-superior-plum border-b-2 transition whitespace-nowrap"
+                       :class="openMenu === 'research' ? 'border-superior-plum text-superior-plum' : 'border-transparent'">
+                        <span>Research</span>
+                        <span class="text-[10px] opacity-70">▾</span>
+                    </a>
+
+                    <!-- Level 1 Dropdown Panel -->
+                    <div x-show="openMenu === 'research'"
+                         x-transition.opacity.duration.150ms
+                         x-cloak
+                         class="absolute top-full left-0 w-72 bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/research/oric"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 0 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>ORIC</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/research/innovation"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 1 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Innovation @ Superior</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/research"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 2 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Research Impact</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/research/commercial-facilities"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 3 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Commercial Facilities</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/research/impact-fund"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 4 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Superior Impact Fund</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/research/ciri"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 5 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Interdisciplinary Research Center (CIRI)</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/research/knowledge-exchange"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 6 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Knowledge Exchange Program</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                            </div>
+                </div>
+                            <div class="relative shrink-0"
+                     @mouseenter="openMenu = 'international'; openSub = null">
+                    <a href="/internationalization"
+                       class="py-7 inline-flex items-center gap-1 hover:text-superior-plum border-b-2 transition whitespace-nowrap"
+                       :class="openMenu === 'international' ? 'border-superior-plum text-superior-plum' : 'border-transparent'">
+                        <span>Internationalization</span>
+                        <span class="text-[10px] opacity-70">▾</span>
+                    </a>
+
+                    <!-- Level 1 Dropdown Panel -->
+                    <div x-show="openMenu === 'international'"
+                         x-transition.opacity.duration.150ms
+                         x-cloak
+                         class="absolute top-full right-0 w-72 bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/internationalization"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 0 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Internationalization</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = 1">
+                                <a href="/explore/international/international-programs"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 1 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>International Programs</span>
+                                                                            <span class="text-xs shrink-0">▸</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                                    <div x-show="openSub === 1"
+                                         x-transition.opacity.duration.120ms
+                                         x-cloak
+                                         class="absolute top-0 right-full mr-0.5 w-80 max-h-[75vh] overflow-y-auto bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                    <a href="/explore/international/semester-exchange"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Semester Exchange Program
+                                            </a>
+                                                                                    <a href="/explore/international/global-pathway"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Global Pathway Program
+                                            </a>
+                                                                                    <a href="/explore/international/1m-global-experience"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                1M with Global Experience
+                                            </a>
+                                                                                    <a href="/explore/international/speaksure"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Speaksure Language Centre
+                                            </a>
+                                                                                    <a href="/explore/international/further-higher-education"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Further Higher Education
+                                            </a>
+                                                                            </div>
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/international/international-students"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 2 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>International Students</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/international/why-superior"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 3 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Why Superior for International Program</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/international/how-to-apply"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 4 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>How to apply as an International Student</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/international/african-students-association"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 5 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>African Students Association Pakistan</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/international/fee-structure"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 6 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Fee Structure for International Students</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/international/handbooks"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 7 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Handbooks for International Students</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = 8">
+                                <a href="/explore/international/partnerships"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 8 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>International Partnerships</span>
+                                                                            <span class="text-xs shrink-0">▸</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                                    <div x-show="openSub === 8"
+                                         x-transition.opacity.duration.120ms
+                                         x-cloak
+                                         class="absolute top-0 right-full mr-0.5 w-80 max-h-[75vh] overflow-y-auto bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                    <a href="/explore/international/partnerships"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Global University MoUs
+                                            </a>
+                                                                                    <a href="/explore/international/erasmus-tracks"
+                                               class="block px-5 py-2.5 text-[13px] text-superior-ink hover:bg-superior-plum hover:text-white transition whitespace-normal leading-snug">
+                                                Erasmus+ &amp; Dual Degree Tracks
+                                            </a>
+                                                                            </div>
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/international/our-team"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 9 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Our Team</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                            </div>
+                </div>
+                            <div class="relative shrink-0"
+                     @mouseenter="openMenu = 'student_hub'; openSub = null">
+                    <a href="/student-hub"
+                       class="py-7 inline-flex items-center gap-1 hover:text-superior-plum border-b-2 transition whitespace-nowrap"
+                       :class="openMenu === 'student_hub' ? 'border-superior-plum text-superior-plum' : 'border-transparent'">
+                        <span>Student Hub</span>
+                        <span class="text-[10px] opacity-70">▾</span>
+                    </a>
+
+                    <!-- Level 1 Dropdown Panel -->
+                    <div x-show="openMenu === 'student_hub'"
+                         x-transition.opacity.duration.150ms
+                         x-cloak
+                         class="absolute top-full right-0 w-72 bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/student-hub"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 0 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Student Hub Overview</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/student-hub/societies"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 1 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Societies &amp; Student Clubs</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/student-hub/career-placement"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 2 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Career &amp; 3U1M Placement Office</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/student-hub/transport"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 3 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Sargodha Campus Transport Fleet</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/student-hub/sports"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 4 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Sports &amp; Wellness Complex</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                            </div>
+                </div>
+                            <div class="relative shrink-0"
+                     @mouseenter="openMenu = 'centres'; openSub = null">
+                    <a href="/centres"
+                       class="py-7 inline-flex items-center gap-1 hover:text-superior-plum border-b-2 transition whitespace-nowrap"
+                       :class="openMenu === 'centres' ? 'border-superior-plum text-superior-plum' : 'border-transparent'">
+                        <span>Centres</span>
+                        <span class="text-[10px] opacity-70">▾</span>
+                    </a>
+
+                    <!-- Level 1 Dropdown Panel -->
+                    <div x-show="openMenu === 'centres'"
+                         x-transition.opacity.duration.150ms
+                         x-cloak
+                         class="absolute top-full right-0 w-72 bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/centres"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 0 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>All Centres of Excellence</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/centres/cmaced"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 1 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>CMACED Entrepreneurship Hub</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/centres/rehab-clinic"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 2 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Rehabilitation &amp; Physical Therapy Clinic</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                                                                <div class="relative"
+                                 @mouseenter="openSub = null">
+                                <a href="/explore/centres/ai-lab"
+                                   class="px-5 py-3 text-[13px] font-medium flex items-center justify-between gap-3 transition whitespace-normal leading-snug"
+                                   :class="openSub === 3 ? 'bg-superior-plum text-white font-semibold' : 'text-superior-ink hover:bg-superior-plum hover:text-white'">
+                                    <span>Software &amp; Applied AI Lab</span>
+                                                                    </a>
+
+                                <!-- Level 2 Flyout Submenu -->
+                                                            </div>
+                                            </div>
+                </div>
+                    </nav>
+
+        <!-- Apply Online & Portals Dropdown -->
+        <div class="hidden xl:flex items-center gap-2.5 shrink-0">
+            <a href="/apply-online"
+               class="inline-flex items-center gap-1.5 bg-superior-plum text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-md hover:bg-superior-plumDark transition whitespace-nowrap shadow-xs">
+                <span>Apply Online</span>
+            </a>
+
+            <div class="relative" @mouseenter="openMenu = 'portals'; openSub = null">
+                <a href="/portal/login"
+                   class="inline-flex items-center gap-1.5 border border-superior-plum text-superior-plum text-xs font-bold uppercase tracking-wider px-3.5 py-2.5 rounded-md hover:bg-superior-plum hover:text-white transition whitespace-nowrap">
+                    <span>Portals</span>
+                    <span class="text-[10px]">▾</span>
+                </a>
+
+                <div x-show="openMenu === 'portals'" x-cloak
+                     class="absolute right-0 top-full w-64 bg-white border border-stone-200 shadow-2xl py-2 z-50">
+                    <a href="/portal/login" class="block px-5 py-2.5 text-xs font-semibold text-superior-ink hover:bg-superior-plum hover:text-white">Student LMS &amp; Social Feed</a>
+                    <a href="/portal/login" class="block px-5 py-2.5 text-xs font-semibold text-superior-ink hover:bg-superior-plum hover:text-white">Teacher Grading Console</a>
+                    <a href="/portal/login" class="block px-5 py-2.5 text-xs font-semibold text-superior-ink hover:bg-superior-plum hover:text-white">Staff Collaboration Workspace</a>
+                    <a href="/portal/login" class="block px-5 py-2.5 text-xs font-semibold text-superior-ink hover:bg-superior-plum hover:text-white">Parent &amp; Student Complaint Desk</a>
+                    <a href="/portal/login" class="block px-5 py-2.5 text-xs font-semibold text-superior-ink hover:bg-superior-plum hover:text-white">Principal / Admin Command Center</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button type="button" @click="mobileOpen = !mobileOpen"
+                class="xl:hidden p-2 rounded-md text-superior-plum hover:bg-superior-alabaster">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Mobile Accordion Drawer -->
+    <div x-show="mobileOpen" x-cloak class="xl:hidden bg-white border-t border-stone-200 px-4 py-4 space-y-2 max-h-[80vh] overflow-y-auto">
+                    <div x-data="{ subOpen: false }" class="border-b border-stone-100 pb-2">
+                <div class="flex items-center justify-between">
+                    <a href="/about-us" class="py-1.5 text-sm font-bold text-superior-plumDark">
+                        About Us
+                    </a>
+                    <button type="button" @click="subOpen = !subOpen" class="px-2 py-1 text-xs font-bold text-superior-plum">
+                        <span x-text="subOpen ? '−' : '+'"></span>
+                    </button>
+                </div>
+                <div x-show="subOpen" x-cloak class="pl-3 mt-1 space-y-1.5">
+                                            <a href="/about-us" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            About Superior University
+                        </a>
+                                            <a href="/explore/about/3c-philosophy" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Belief -&gt; 3C -&gt; Impact Philosophy
+                        </a>
+                                            <a href="/sargodha-campus" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Sargodha Campus Profile
+                        </a>
+                                            <a href="/explore/about/vision-mission" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Vision, Mission &amp; Core Values
+                        </a>
+                                            <a href="/explore/about/leadership" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Leadership &amp; Academic Governance
+                        </a>
+                                            <a href="/explore/about/qec" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Quality Enhancement Cell (QEC)
+                        </a>
+                                    </div>
+            </div>
+                    <div x-data="{ subOpen: false }" class="border-b border-stone-100 pb-2">
+                <div class="flex items-center justify-between">
+                    <a href="/academics" class="py-1.5 text-sm font-bold text-superior-plumDark">
+                        Academics
+                    </a>
+                    <button type="button" @click="subOpen = !subOpen" class="px-2 py-1 text-xs font-bold text-superior-plum">
+                        <span x-text="subOpen ? '−' : '+'"></span>
+                    </button>
+                </div>
+                <div x-show="subOpen" x-cloak class="pl-3 mt-1 space-y-1.5">
+                                            <a href="/academics" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Faculties
+                        </a>
+                                            <a href="/explore/academics/undergraduate-studies" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Undergraduate Studies
+                        </a>
+                                            <a href="/explore/academics/post-graduate-studies" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Post Graduate Studies
+                        </a>
+                                            <a href="/explore/academics/associate-degree-programs" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Associate Degree Programs
+                        </a>
+                                            <a href="/explore/academics/medical-colleges" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Medical Colleges
+                        </a>
+                                            <a href="/explore/academics/convocation" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Convocation
+                        </a>
+                                            <a href="/explore/academics/regulations" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Regulations
+                        </a>
+                                            <a href="/explore/academics/ways-to-study" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Ways to study (3U1M Framework)
+                        </a>
+                                    </div>
+            </div>
+                    <div x-data="{ subOpen: false }" class="border-b border-stone-100 pb-2">
+                <div class="flex items-center justify-between">
+                    <a href="/admissions" class="py-1.5 text-sm font-bold text-superior-plumDark">
+                        Admissions
+                    </a>
+                    <button type="button" @click="subOpen = !subOpen" class="px-2 py-1 text-xs font-bold text-superior-plum">
+                        <span x-text="subOpen ? '−' : '+'"></span>
+                    </button>
+                </div>
+                <div x-show="subOpen" x-cloak class="pl-3 mt-1 space-y-1.5">
+                                            <a href="/admissions" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Admissions at Superior University
+                        </a>
+                                            <a href="/explore/admissions/guidelines" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Admissions Guidelines
+                        </a>
+                                            <a href="/admissions" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Scholarships &amp; Fee Calculator
+                        </a>
+                                            <a href="/explore/admissions/fee-structure" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Fee Structure
+                        </a>
+                                            <a href="/explore/admissions/officers-feedback" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Officer&#039;s Feedback
+                        </a>
+                                    </div>
+            </div>
+                    <div x-data="{ subOpen: false }" class="border-b border-stone-100 pb-2">
+                <div class="flex items-center justify-between">
+                    <a href="/alumni" class="py-1.5 text-sm font-bold text-superior-plumDark">
+                        Alumni
+                    </a>
+                    <button type="button" @click="subOpen = !subOpen" class="px-2 py-1 text-xs font-bold text-superior-plum">
+                        <span x-text="subOpen ? '−' : '+'"></span>
+                    </button>
+                </div>
+                <div x-show="subOpen" x-cloak class="pl-3 mt-1 space-y-1.5">
+                                            <a href="/alumni" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Superior Alumni
+                        </a>
+                                            <a href="/explore/alumni/benefits-services" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Benefits &amp; Services
+                        </a>
+                                            <a href="/explore/alumni/giving" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Giving to Superior University
+                        </a>
+                                            <a href="/explore/alumni/our-identity" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Our Identity
+                        </a>
+                                            <a href="/explore/alumni/events-hub" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Events Hub
+                        </a>
+                                            <a href="/explore/alumni/association" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Alumni Association
+                        </a>
+                                            <a href="/explore/alumni/newsletter" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Alumni Newsletter
+                        </a>
+                                            <a href="/explore/alumni/contact-office" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Contact Alumni Relations Office
+                        </a>
+                                    </div>
+            </div>
+                    <div x-data="{ subOpen: false }" class="border-b border-stone-100 pb-2">
+                <div class="flex items-center justify-between">
+                    <a href="/research" class="py-1.5 text-sm font-bold text-superior-plumDark">
+                        Research
+                    </a>
+                    <button type="button" @click="subOpen = !subOpen" class="px-2 py-1 text-xs font-bold text-superior-plum">
+                        <span x-text="subOpen ? '−' : '+'"></span>
+                    </button>
+                </div>
+                <div x-show="subOpen" x-cloak class="pl-3 mt-1 space-y-1.5">
+                                            <a href="/explore/research/oric" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            ORIC
+                        </a>
+                                            <a href="/explore/research/innovation" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Innovation @ Superior
+                        </a>
+                                            <a href="/research" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Research Impact
+                        </a>
+                                            <a href="/explore/research/commercial-facilities" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Commercial Facilities
+                        </a>
+                                            <a href="/explore/research/impact-fund" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Superior Impact Fund
+                        </a>
+                                            <a href="/explore/research/ciri" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Interdisciplinary Research Center (CIRI)
+                        </a>
+                                            <a href="/explore/research/knowledge-exchange" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Knowledge Exchange Program
+                        </a>
+                                    </div>
+            </div>
+                    <div x-data="{ subOpen: false }" class="border-b border-stone-100 pb-2">
+                <div class="flex items-center justify-between">
+                    <a href="/internationalization" class="py-1.5 text-sm font-bold text-superior-plumDark">
+                        Internationalization
+                    </a>
+                    <button type="button" @click="subOpen = !subOpen" class="px-2 py-1 text-xs font-bold text-superior-plum">
+                        <span x-text="subOpen ? '−' : '+'"></span>
+                    </button>
+                </div>
+                <div x-show="subOpen" x-cloak class="pl-3 mt-1 space-y-1.5">
+                                            <a href="/internationalization" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Internationalization
+                        </a>
+                                            <a href="/explore/international/international-programs" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            International Programs
+                        </a>
+                                            <a href="/explore/international/international-students" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            International Students
+                        </a>
+                                            <a href="/explore/international/why-superior" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Why Superior for International Program
+                        </a>
+                                            <a href="/explore/international/how-to-apply" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            How to apply as an International Student
+                        </a>
+                                            <a href="/explore/international/african-students-association" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            African Students Association Pakistan
+                        </a>
+                                            <a href="/explore/international/fee-structure" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Fee Structure for International Students
+                        </a>
+                                            <a href="/explore/international/handbooks" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Handbooks for International Students
+                        </a>
+                                            <a href="/explore/international/partnerships" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            International Partnerships
+                        </a>
+                                            <a href="/explore/international/our-team" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Our Team
+                        </a>
+                                    </div>
+            </div>
+                    <div x-data="{ subOpen: false }" class="border-b border-stone-100 pb-2">
+                <div class="flex items-center justify-between">
+                    <a href="/student-hub" class="py-1.5 text-sm font-bold text-superior-plumDark">
+                        Student Hub
+                    </a>
+                    <button type="button" @click="subOpen = !subOpen" class="px-2 py-1 text-xs font-bold text-superior-plum">
+                        <span x-text="subOpen ? '−' : '+'"></span>
+                    </button>
+                </div>
+                <div x-show="subOpen" x-cloak class="pl-3 mt-1 space-y-1.5">
+                                            <a href="/student-hub" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Student Hub Overview
+                        </a>
+                                            <a href="/explore/student-hub/societies" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Societies &amp; Student Clubs
+                        </a>
+                                            <a href="/explore/student-hub/career-placement" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Career &amp; 3U1M Placement Office
+                        </a>
+                                            <a href="/explore/student-hub/transport" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Sargodha Campus Transport Fleet
+                        </a>
+                                            <a href="/explore/student-hub/sports" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Sports &amp; Wellness Complex
+                        </a>
+                                    </div>
+            </div>
+                    <div x-data="{ subOpen: false }" class="border-b border-stone-100 pb-2">
+                <div class="flex items-center justify-between">
+                    <a href="/centres" class="py-1.5 text-sm font-bold text-superior-plumDark">
+                        Centres
+                    </a>
+                    <button type="button" @click="subOpen = !subOpen" class="px-2 py-1 text-xs font-bold text-superior-plum">
+                        <span x-text="subOpen ? '−' : '+'"></span>
+                    </button>
+                </div>
+                <div x-show="subOpen" x-cloak class="pl-3 mt-1 space-y-1.5">
+                                            <a href="/centres" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            All Centres of Excellence
+                        </a>
+                                            <a href="/explore/centres/cmaced" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            CMACED Entrepreneurship Hub
+                        </a>
+                                            <a href="/explore/centres/rehab-clinic" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Rehabilitation &amp; Physical Therapy Clinic
+                        </a>
+                                            <a href="/explore/centres/ai-lab" class="block text-xs text-superior-slate hover:text-superior-plum py-1">
+                            Software &amp; Applied AI Lab
+                        </a>
+                                    </div>
+            </div>
+                <div class="pt-2 flex gap-3">
+            <a href="/apply-online" class="flex-1 text-center bg-superior-plum text-white py-2.5 rounded font-bold text-xs uppercase">Apply Online</a>
+            <a href="/portal/login" class="flex-1 text-center border border-superior-plum text-superior-plum py-2.5 rounded font-bold text-xs uppercase">Portals</a>
+        </div>
+    </div>
+</header>
+    <main class="flex-1">
+        <section class="relative h-[280px] sm:h-[330px] flex items-end bg-superior-plumDark text-white overflow-hidden">
+    <img src="/images/superior/faculty-cs.jpg"
+         onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&amp;fit=crop&amp;w=1920&amp;q=80';"
+         alt="Degree Programs &amp; Curriculum Explorer"
+         class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-gradient-to-r from-superior-plumDark/90 via-superior-plumDark/75 to-superior-plumDark/45"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pb-10">
+        <div class="text-xs font-bold uppercase tracking-widest text-superior-goldLight mb-2">
+            Sargodha Campus Academics - 3U1M Curriculum
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-bold tracking-tight">Degree Programs &amp; Curriculum Explorer</h1>
+                    <p class="text-sm sm:text-base text-white/85 max-w-2xl mt-2.5">Filter undergraduate and professional degree offerings across our five Sargodha Campus faculties.</p>
+            </div>
+</section>
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14"
+         x-data="{ search: '', selectedFaculty: 'all' }">
+    <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm mb-8 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-wrap gap-2">
+            <button type="button" @click="selectedFaculty = 'all'"
+                    :class="selectedFaculty === 'all' ? 'bg-superior-plum text-white' : 'bg-superior-alabaster text-superior-ink border border-stone-200'"
+                    class="px-3.5 py-2 rounded-md text-xs font-bold uppercase transition">
+                All Faculties
+            </button>
+                            <button type="button" @click="selectedFaculty = 'computer-science-it'"
+                        :class="selectedFaculty === 'computer-science-it' ? 'bg-superior-plum text-white' : 'bg-superior-alabaster text-superior-ink border border-stone-200'"
+                        class="px-3.5 py-2 rounded-md text-xs font-bold uppercase transition">
+                    Faculty of Computer Science &amp; IT
+                </button>
+                            <button type="button" @click="selectedFaculty = 'business-management-sciences'"
+                        :class="selectedFaculty === 'business-management-sciences' ? 'bg-superior-plum text-white' : 'bg-superior-alabaster text-superior-ink border border-stone-200'"
+                        class="px-3.5 py-2 rounded-md text-xs font-bold uppercase transition">
+                    Faculty of Business &amp; Management Sciences
+                </button>
+                            <button type="button" @click="selectedFaculty = 'allied-health-sciences'"
+                        :class="selectedFaculty === 'allied-health-sciences' ? 'bg-superior-plum text-white' : 'bg-superior-alabaster text-superior-ink border border-stone-200'"
+                        class="px-3.5 py-2 rounded-md text-xs font-bold uppercase transition">
+                    Faculty of Allied Health Sciences
+                </button>
+                            <button type="button" @click="selectedFaculty = 'arts-humanities'"
+                        :class="selectedFaculty === 'arts-humanities' ? 'bg-superior-plum text-white' : 'bg-superior-alabaster text-superior-ink border border-stone-200'"
+                        class="px-3.5 py-2 rounded-md text-xs font-bold uppercase transition">
+                    Faculty of Arts &amp; Humanities
+                </button>
+                            <button type="button" @click="selectedFaculty = 'art-design'"
+                        :class="selectedFaculty === 'art-design' ? 'bg-superior-plum text-white' : 'bg-superior-alabaster text-superior-ink border border-stone-200'"
+                        class="px-3.5 py-2 rounded-md text-xs font-bold uppercase transition">
+                    Faculty of Art &amp; Design
+                </button>
+                    </div>
+        <input type="text" x-model="search" placeholder="Search program (BSCS, BBA, DPT)..."
+               class="w-full sm:w-72 rounded-md border-stone-300 text-sm focus:border-superior-plum focus:ring-superior-plum">
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div x-show="(selectedFaculty === 'all' || selectedFaculty === 'computer-science-it') && ('bscs bs computer science'.includes(search.toLowerCase()))"
+                 class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between text-xs font-bold">
+                        <span class="text-superior-plum uppercase">BSCS</span>
+                        <span class="text-superior-gold">4 Years (3U1M)</span>
+                    </div>
+                    <h2 class="text-lg font-bold mt-2">BS Computer Science</h2>
+                    <p class="text-xs text-superior-slate mt-1">Faculty of Computer Science &amp; IT</p>
+                    <p class="text-sm text-superior-slate mt-3 leading-relaxed"></p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between text-xs">
+                    <span class="font-bold text-superior-ink">PKR 118,000 / sem</span>
+                    <a href="/apply-online?program_id=1" class="font-bold text-superior-plum hover:underline">
+                        Apply Now ->
+                    </a>
+                </div>
+            </div>
+                    <div x-show="(selectedFaculty === 'all' || selectedFaculty === 'computer-science-it') && ('bsse bs software engineering'.includes(search.toLowerCase()))"
+                 class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between text-xs font-bold">
+                        <span class="text-superior-plum uppercase">BSSE</span>
+                        <span class="text-superior-gold">4 Years (3U1M)</span>
+                    </div>
+                    <h2 class="text-lg font-bold mt-2">BS Software Engineering</h2>
+                    <p class="text-xs text-superior-slate mt-1">Faculty of Computer Science &amp; IT</p>
+                    <p class="text-sm text-superior-slate mt-3 leading-relaxed"></p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between text-xs">
+                    <span class="font-bold text-superior-ink">PKR 115,000 / sem</span>
+                    <a href="/apply-online?program_id=2" class="font-bold text-superior-plum hover:underline">
+                        Apply Now ->
+                    </a>
+                </div>
+            </div>
+                    <div x-show="(selectedFaculty === 'all' || selectedFaculty === 'business-management-sciences') && ('bba bachelor of business administration (bba)'.includes(search.toLowerCase()))"
+                 class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between text-xs font-bold">
+                        <span class="text-superior-plum uppercase">BBA</span>
+                        <span class="text-superior-gold">4 Years (3U1M)</span>
+                    </div>
+                    <h2 class="text-lg font-bold mt-2">Bachelor of Business Administration (BBA)</h2>
+                    <p class="text-xs text-superior-slate mt-1">Faculty of Business &amp; Management Sciences</p>
+                    <p class="text-sm text-superior-slate mt-3 leading-relaxed"></p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between text-xs">
+                    <span class="font-bold text-superior-ink">PKR 105,000 / sem</span>
+                    <a href="/apply-online?program_id=3" class="font-bold text-superior-plum hover:underline">
+                        Apply Now ->
+                    </a>
+                </div>
+            </div>
+                    <div x-show="(selectedFaculty === 'all' || selectedFaculty === 'allied-health-sciences') && ('dpt doctor of physical therapy (dpt)'.includes(search.toLowerCase()))"
+                 class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between text-xs font-bold">
+                        <span class="text-superior-plum uppercase">DPT</span>
+                        <span class="text-superior-gold">5 Years (3U1M)</span>
+                    </div>
+                    <h2 class="text-lg font-bold mt-2">Doctor of Physical Therapy (DPT)</h2>
+                    <p class="text-xs text-superior-slate mt-1">Faculty of Allied Health Sciences</p>
+                    <p class="text-sm text-superior-slate mt-3 leading-relaxed"></p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between text-xs">
+                    <span class="font-bold text-superior-ink">PKR 135,000 / sem</span>
+                    <a href="/apply-online?program_id=4" class="font-bold text-superior-plum hover:underline">
+                        Apply Now ->
+                    </a>
+                </div>
+            </div>
+                    <div x-show="(selectedFaculty === 'all' || selectedFaculty === 'arts-humanities') && ('bs-eng bs english literature &amp; linguistics'.includes(search.toLowerCase()))"
+                 class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between text-xs font-bold">
+                        <span class="text-superior-plum uppercase">BS-ENG</span>
+                        <span class="text-superior-gold">4 Years (3U1M)</span>
+                    </div>
+                    <h2 class="text-lg font-bold mt-2">BS English Literature &amp; Linguistics</h2>
+                    <p class="text-xs text-superior-slate mt-1">Faculty of Arts &amp; Humanities</p>
+                    <p class="text-sm text-superior-slate mt-3 leading-relaxed"></p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between text-xs">
+                    <span class="font-bold text-superior-ink">PKR 82,000 / sem</span>
+                    <a href="/apply-online?program_id=5" class="font-bold text-superior-plum hover:underline">
+                        Apply Now ->
+                    </a>
+                </div>
+            </div>
+                    <div x-show="(selectedFaculty === 'all' || selectedFaculty === 'art-design') && ('bfa-vcd bfa visual communication &amp; graphic design'.includes(search.toLowerCase()))"
+                 class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between text-xs font-bold">
+                        <span class="text-superior-plum uppercase">BFA-VCD</span>
+                        <span class="text-superior-gold">4 Years (3U1M)</span>
+                    </div>
+                    <h2 class="text-lg font-bold mt-2">BFA Visual Communication &amp; Graphic Design</h2>
+                    <p class="text-xs text-superior-slate mt-1">Faculty of Art &amp; Design</p>
+                    <p class="text-sm text-superior-slate mt-3 leading-relaxed"></p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between text-xs">
+                    <span class="font-bold text-superior-ink">PKR 98,000 / sem</span>
+                    <a href="/apply-online?program_id=6" class="font-bold text-superior-plum hover:underline">
+                        Apply Now ->
+                    </a>
+                </div>
+            </div>
+            </div>
+</section>
+    </main>
+
+            <section class="relative bg-white border-t border-stone-200 py-20 overflow-hidden">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-superior-gold">Admissions Open - Spring / Fall 2026</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-superior-plumDark mt-2">
+            Embark on a Transformative Journey!
+        </h2>
+        <p class="text-base text-superior-slate mt-3 max-w-2xl mx-auto leading-relaxed">
+            For Admission Queries &amp; Campus Visits - Superior University Sargodha Campus
+        </p>
+
+        <div class="mt-6 space-y-1.5 text-sm text-superior-ink">
+            <p class="font-semibold">10-KM Lahore Road, Sargodha, Punjab, Pakistan</p>
+            <p>
+                Campus Switchboard: <a href="tel:0482110000" class="font-bold text-superior-plum hover:underline">048-211-00-00</a>
+                <span class="mx-2 text-stone-300">|</span>
+                Admissions Helpline: <a href="tel:03111133391" class="font-bold text-superior-plum hover:underline">0311-1133391</a>
+            </p>
+            <p>
+                Email: <a href="mailto:principal_sgd@superior.edu.pk" class="font-semibold text-superior-plum underline">principal_sgd@superior.edu.pk</a>
+            </p>
+        </div>
+
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+            <a href="/apply-online"
+               class="bg-superior-plum text-white font-bold text-xs uppercase tracking-wider px-8 py-4 rounded-md hover:bg-superior-plumDark transition shadow-sm">
+                Apply Online Now
+            </a>
+            <a href="/admissions"
+               class="border border-superior-plum text-superior-plum font-bold text-xs uppercase tracking-wider px-8 py-4 rounded-md hover:bg-superior-alabaster transition">
+                Calculate Merit Scholarship
+            </a>
+        </div>
+    </div>
+</section>    
+    <footer class="bg-superior-plumDark text-white/85 border-t border-white/10 mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+            <div class="font-serif text-xl font-bold text-white">Superior University</div>
+            <div class="text-xs uppercase tracking-[0.2em] text-superior-goldLight font-semibold mt-1">Sargodha Campus</div>
+            <p class="text-sm text-white/75 mt-4 leading-relaxed">
+                Empowering Sargodha Division with globally benchmarked degrees, the 3U1M market-immersion framework, and our core ethos: Belief → 3C → Impact.
+            </p>
+        </div>
+
+        <div>
+            <h4 class="font-sans text-xs font-bold uppercase tracking-widest text-superior-goldLight mb-4">Academics &amp; Campus</h4>
+            <ul class="space-y-2.5 text-sm">
+                <li><a href="/academics" class="hover:text-white">Faculties &amp; Degree Programs</a></li>
+                <li><a href="/admissions" class="hover:text-white">Fee Structure &amp; Scholarships</a></li>
+                <li><a href="/research" class="hover:text-white">ORIC &amp; Applied Research</a></li>
+                <li><a href="/centres" class="hover:text-white">CMACED Entrepreneurship Center</a></li>
+                <li><a href="/news" class="hover:text-white">Campus News &amp; Blog</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-sans text-xs font-bold uppercase tracking-widest text-superior-goldLight mb-4">Institutional Portals</h4>
+            <ul class="space-y-2.5 text-sm">
+                <li><a href="/portal/login" class="hover:text-white">Student LMS &amp; Social Hub</a></li>
+                <li><a href="/portal/login" class="hover:text-white">Faculty &amp; Teacher Workspace</a></li>
+                <li><a href="/portal/login" class="hover:text-white">Staff Collaboration Board</a></li>
+                <li><a href="/portal/login" class="hover:text-white">Student &amp; Parent Complaint Portal</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-sans text-xs font-bold uppercase tracking-widest text-superior-goldLight mb-4">Sargodha Campus Desk</h4>
+            <ul class="space-y-2.5 text-sm text-white/80">
+                <li>Campus Switchboard: <strong class="text-white">048-211-00-00</strong></li>
+                <li>Admissions Helpline: <strong class="text-white">0311-1133391</strong></li>
+                <li>Email: <a href="mailto:principal_sgd@superior.edu.pk" class="underline text-superior-goldLight">principal_sgd@superior.edu.pk</a></li>
+                <li class="pt-2">
+                    <a href="/apply-online" class="inline-block bg-superior-gold text-superior-plumDark font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded hover:bg-superior-goldLight transition">
+                        Start Online Application
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="border-t border-white/10 py-5 text-center text-xs text-white/60">
+        &copy; 2026 Superior University — Sargodha Campus. All Rights Reserved.
+    </div>
+</footer></body>
+</html>
